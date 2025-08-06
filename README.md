@@ -1,1 +1,1 @@
-# cbci-hanging-jobs-python
+# cbci-hanging-jobs-groovy
